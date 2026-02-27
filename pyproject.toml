@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "better-jupyter-mcp-server"
+name = "iflow-mcp_chengjiale150-better-jupyter-mcp-server"
 dynamic = ["version"]
 description = "A powerful MCP server for AI-driven Jupyter Notebook management and execution"
 readme = "README.md"
